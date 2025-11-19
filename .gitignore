@@ -1,0 +1,27 @@
+# === VIRTUAL ENVIRONMENT ===
+env/
+venv/
+.venv/
+
+# === PRIVATE CREDENTIALS ===
+.env
+*.env
+
+# === VECTOR DATABASE ===
+chroma_db/
+
+# === PYTHON CACHE ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# === VS CODE & EDITOR ===
+.vscode/
+.idea/
+
+# === OS JUNK FILES ===
+.DS_Store
+Thumbs.db
+
+
